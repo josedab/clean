@@ -65,7 +65,7 @@ interactive = [
 api = [
     "fastapi>=0.100.0",
     "uvicorn>=0.23.0",
-    "pydantic>=2.0.0",
+    "pydantic>=2.12.5",
     "python-multipart>=0.0.6",
 ]
 all = [
