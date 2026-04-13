@@ -59,7 +59,7 @@ huggingface = [
     "datasets>=2.0.0",
 ]
 interactive = [
-    "plotly>=5.0.0",
+    "plotly>=6.7.0",
     "ipywidgets>=7.6.0",
 ]
 api = [
